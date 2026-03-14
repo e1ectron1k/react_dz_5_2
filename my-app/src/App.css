@@ -1,0 +1,29 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.note-list {
+  margin-top: 20px;
+}
+
+.note-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error {
+  color: red;
+  margin: 10px 0;
+}
+
+button {
+  margin-left: 5px;
+  padding: 5px 10px;
+}
